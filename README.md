@@ -105,9 +105,10 @@ The KNN model is evaluated using the following metrics:
 
 The actual evaluation results are generated when the project code is executed.
 
+
 ## 9. Project Structure
 
-
+```text
 KNN-ML-IMAGECLASSIFICATION/
 │
 ├── notebooks/
@@ -121,6 +122,8 @@ KNN-ML-IMAGECLASSIFICATION/
 ├── KNN_Presentation.pptx
 ├── README.md
 └── requirements.txt
+```
+
 
 
 ## 10. Installation and Execution
