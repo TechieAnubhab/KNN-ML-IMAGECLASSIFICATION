@@ -1,110 +1,67 @@
-# KNN Classification Using MNIST Handwritten Digit Dataset
+# KNN Image Classification Using MNIST Handwritten Digit Dataset
 
 ## 1. Project Overview
 
 This project implements a Machine Learning classification model using the **K-Nearest Neighbors (KNN)** algorithm to recognize handwritten digits from 0 to 9.
 
-The project uses the MNIST handwritten digit dataset and Python to train a model that can identify digits from grayscale images.
+The project uses the MNIST handwritten digit dataset and Python to classify grayscale images.
 
-The implementation is beginner-friendly and performed using Google Colab.
+## 2. Project Objectives
 
-## 2. Objectives
-
-- Understand the K-Nearest Neighbors (KNN) algorithm.
-- Load and explore the MNIST dataset.
-- Perform data preprocessing and normalization.
-- Train a KNN classification model.
-- Predict handwritten digits.
-- Evaluate model performance using accuracy and other evaluation metrics.
+- Understand the K-Nearest Neighbors classification algorithm.
+- Apply KNN to handwritten digit image classification.
+- Preprocess image data for machine learning.
+- Train and test the classification model.
+- Evaluate model performance using classification metrics.
 
 ## 3. Dataset Description
 
-The MNIST dataset is a popular dataset used for handwritten digit recognition.
+The project uses the **MNIST Handwritten Digit Dataset**, which contains grayscale images of handwritten digits from 0 to 9.
 
-**Dataset Information:**
+Each image is represented by 28 × 28 pixels and is converted into a 784-dimensional feature vector for classification.
 
-- Total Images: 70,000
-- Original Training Images: 60,000
-- Original Testing Images: 10,000
-- Image Dimensions: 28 × 28 pixels
-- Features per Image: 784
-- Image Type: Grayscale
-- Classes: 10 (Digits 0–9)
+## 4. Algorithm Used
 
-Each image consists of 784 pixel values representing a handwritten digit.
+**K-Nearest Neighbors (KNN)**
 
-The pixel values range from 0 to 255.
+- Algorithm: K-Nearest Neighbors
+- Number of neighbours (K): 3
+- Task: Multi-class image classification
+- Classes: Digits 0–9
 
-## 4. Algorithm Used: K-Nearest Neighbors (KNN)
+## 5. Technologies Used
 
-KNN is a supervised Machine Learning algorithm used for classification and regression.
+- Python
+- Google Colab
+- NumPy
+- Matplotlib
+- Scikit-learn
 
-It classifies a new data point based on the majority class among its nearest neighbours.
+## 6. Data Preprocessing
 
-**Working of KNN:**
-
-1. Load the labelled training dataset.
-2. Take a new handwritten digit image.
-3. Calculate the distance between the new image and training images.
-4. Identify the K nearest neighbours.
-5. Predict the digit based on majority voting.
-
-In this project, the value of K is set to **3**.
-
-## 5. Technologies and Libraries Used
-
-**Programming Language:** Python
-
-**Platform:** Google Colab
-
-**Libraries:**
-
-- NumPy – For numerical operations.
-- Matplotlib – For visualizing handwritten digit images and graphs.
-- Scikit-learn – For dataset loading, model creation, training, prediction and evaluation.
-
-## 6. Project Implementation
-
-The project follows these steps:
-
-1. Import the required Python libraries.
-2. Load the MNIST dataset using `fetch_openml()`.
-3. Separate the image data (X) and labels (y).
-4. Visualize sample handwritten digit images.
-5. Normalize pixel values between 0 and 1.
-6. Split the dataset into training and testing sets.
-7. Create a KNN classifier with K = 3.
-8. Train the model using the training dataset.
-9. Predict handwritten digits using the testing dataset.
-10. Evaluate the model performance.
-
-## 7. Data Preprocessing
-
-Before training the model, the pixel values are normalized.
-
-The original pixel values range from 0 to 255.
-
-They are divided by 255 to convert them into a range between 0 and 1.
+The image pixel values are normalized by dividing them by 255.0.
 
 The dataset is divided into:
+- Training samples: 10,000
+- Testing samples: 2,000
 
-- Training Dataset: 10,000 images
-- Testing Dataset: 2,000 images
+## 7. Model Implementation
 
-A stratified train-test split is used to maintain the distribution of digit classes.
+The KNN classification model is implemented using the Scikit-learn library.
+
+The notebook includes data preprocessing, model creation, training, prediction and evaluation.
 
 ## 8. Model Evaluation
 
-The KNN model is evaluated using the following metrics:
+The model evaluation includes:
 
-- **Accuracy:** Measures the percentage of correctly classified images.
-- **Precision:** Measures how many predicted class labels are correct.
-- **Recall:** Measures how many actual class members are correctly identified.
-- **F1-Score:** Combines precision and recall.
-- **Confusion Matrix:** Displays the actual and predicted classifications.
+- Accuracy
+- Precision
+- Recall
+- F1-Score
+- Confusion Matrix
 
-The actual evaluation results are generated when the project code is executed.
-
+Actual evaluation results are generated by executing the notebook.
 
 ## 9. Project Structure
 
@@ -114,66 +71,40 @@ KNN-ML-IMAGECLASSIFICATION/
 ├── notebooks/
 │   └── KNN_Image_Classification.ipynb
 │
-├── results/
-│   ├── confusion_matrix.png
-│   └── accuracy_comparison.png
-│
 ├── PROJECT_REPORT.pdf
-├── KNN_Presentation.pptx
+├── KNN_Presentation.pdf
 ├── README.md
 └── requirements.txt
 ```
 
-
-
 ## 10. Installation and Execution
 
-Install the required libraries:
+### Install Required Libraries
 
 ```bash
 pip install numpy matplotlib scikit-learn
 ```
 
-**Steps to run the project:**
+### Steps to Run the Project
 
-1. Open Google Colab.
-2. Create a new notebook.
-3. Copy the project code into separate cells.
-4. Execute the cells in the correct order.
-5. Wait for the MNIST dataset to load.
-6. View the predictions and evaluation results.
+1. Clone or download this repository.
+2. Open Google Colab or Jupyter Notebook.
+3. Open `notebooks/KNN_Image_Classification.ipynb`.
+4. Run all notebook cells sequentially.
+5. View the classification predictions and evaluation results.
 
-Dataset downloading requires an internet connection.
+## 11. Project Documents
 
-## 11. Advantages of KNN
+- [Project Report](PROJECT_REPORT.pdf)
+- [Project Presentation](KNN_Presentation.pdf)
+- [Python Notebook](notebooks/KNN_Image_Classification.ipynb)
 
-- Simple and easy to understand.
-- Easy to implement.
-- Supports multi-class classification.
-- Does not require a complex model training process.
+## 12. Conclusion
 
-## 12. Limitations
-
-- Prediction can be slow for large datasets.
-- Requires storing the training data.
-- Performance depends on the choice of K.
-- Can be affected by irrelevant features and noisy data.
-
-## 13. Future Scope
-
-- Use the complete MNIST dataset for experimentation.
-- Compare KNN with other classification algorithms such as SVM and CNN.
-- Improve prediction efficiency.
-- Develop a web application for handwritten digit recognition.
-
-## 14. Conclusion
-
-This project demonstrates how the K-Nearest Neighbors algorithm can be used for handwritten digit classification using the MNIST dataset.
-
-Through this project, we understand the basic concepts of supervised Machine Learning, data preprocessing, normalization, model training, prediction and performance evaluation.
-
-It provides a practical introduction to image classification using Python and Scikit-learn.
+This project demonstrates the application of the K-Nearest Neighbors algorithm for handwritten digit classification using the MNIST dataset. It provides practical experience in image preprocessing, machine learning model implementation and performance evaluation.
 
 ---
 
-*Developed as a beginner-friendly Machine Learning academic project.*
+**Project:** KNN Image Classification Using MNIST Handwritten Digit Dataset  
+**Language:** Python  
+**Algorithm:** K-Nearest Neighbors (KNN)
