@@ -107,13 +107,21 @@ The actual evaluation results are generated when the project code is executed.
 
 ## 9. Project Structure
 
-```text
-KNN-MNIST-Classification/
+
+KNN-ML-IMAGECLASSIFICATION/
 │
-├── knn_mnist.ipynb
+├── notebooks/
+│   └── KNN_Image_Classification.ipynb
+│
+├── results/
+│   ├── confusion_matrix.png
+│   └── accuracy_comparison.png
+│
+├── PROJECT_REPORT.pdf
+├── KNN_Presentation.pptx
 ├── README.md
 └── requirements.txt
-```
+
 
 ## 10. Installation and Execution
 
